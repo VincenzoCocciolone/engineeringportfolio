@@ -1,4 +1,4 @@
-import { ArrowRight, Bot, CircuitBoard, Cpu, Github, Linkedin, Mail, PlugZap } from 'lucide-react';
+import { ArrowRight, Bot, CircuitBoard, Cpu, Github, Handshake, Linkedin, Mail, PlugZap } from 'lucide-react';
 import { profile } from '@/data/profile';
 import { projects } from '@/data/projects';
 import Reveal from '@/components/Reveal';
@@ -33,8 +33,8 @@ export default function Home({ onNavigate }: { onNavigate: (path: string) => voi
             className="animate-fade-up font-display text-4xl sm:text-6xl font-semibold tracking-tight leading-[1.1] max-w-3xl"
             style={{ animationDelay: '100ms' }}
           >
-            {profile.name}
-            <span className="block text-copper-300 mt-2">{profile.title}</span>
+            {profile.heroTitle}
+            <span className="block text-copper-300 mt-2">{profile.heroSubtitle}</span>
           </h1>
 
           <p
@@ -82,6 +82,17 @@ export default function Home({ onNavigate }: { onNavigate: (path: string) => voi
                   className="p-2.5 rounded-md text-ink-400 hover:text-paper-50 hover:bg-ink-800 transition-colors"
                 >
                   <Linkedin size={18} />
+                </a>
+              )}
+              {profile.handshake && (
+                <a
+                  href={profile.handshake}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Handshake profile"
+                  className="p-2.5 rounded-md text-ink-400 hover:text-paper-50 hover:bg-ink-800 transition-colors"
+                >
+                  <Handshake size={18} />
                 </a>
               )}
               <a

@@ -41,27 +41,6 @@ export default function Skills() {
         ))}
       </div>
 
-      <Reveal delay={120}>
-        <div className="mt-12 rounded-xl bg-ink-900 p-7 sm:p-9 relative overflow-hidden">
-          <div className="absolute inset-0 bg-blueprint" aria-hidden="true" />
-          <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-5">
-            <div>
-              <h2 className="font-display text-lg font-semibold text-paper-50">
-                Want the full detail?
-              </h2>
-              <p className="mt-1 text-sm text-ink-400">
-                I'm happy to walk through any of these in depth — or send my résumé on request.
-              </p>
-            </div>
-            <a
-              href="/contact"
-              className="shrink-0 inline-flex justify-center items-center rounded-md bg-copper-500 px-6 py-3 text-sm font-semibold text-paper-50 hover:bg-copper-400 transition-colors"
-            >
-              Contact me
-            </a>
-          </div>
-        </div>
-      </Reveal>
     </div>
   );
 }
