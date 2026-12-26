@@ -1,4 +1,4 @@
-import { ArrowRight, Wrench } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { projects } from '@/data/projects';
 import SectionHeading from '@/components/SectionHeading';
 import Reveal from '@/components/Reveal';
@@ -60,7 +60,7 @@ export default function Projects({ onNavigate }: { onNavigate: (path: string) =>
                 </div>
 
                 <span className="mt-auto pt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-copper-600">
-                  Read case study
+                  View project details
                   <ArrowRight
                     size={15}
                     className="transition-transform duration-200 group-hover:translate-x-1"
@@ -72,12 +72,6 @@ export default function Projects({ onNavigate }: { onNavigate: (path: string) =>
         ))}
       </div>
 
-      <Reveal delay={100}>
-        <p className="mt-14 flex items-center gap-2 rounded-xl border border-dashed border-ink-900/15 bg-paper-100 p-5 text-sm text-ink-500">
-          <Wrench size={15} className="shrink-0 text-copper-500" />
-          Project photos are from my uploaded build documentation.
-        </p>
-      </Reveal>
     </div>
   );
 }

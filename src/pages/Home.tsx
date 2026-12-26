@@ -1,4 +1,4 @@
-import { ArrowRight, Bot, ChevronDown, CircuitBoard, Cpu, Github, Linkedin, Mail, PlugZap } from 'lucide-react';
+import { ArrowRight, Bot, CircuitBoard, Cpu, Github, Linkedin, Mail, PlugZap } from 'lucide-react';
 import { profile } from '@/data/profile';
 import { projects } from '@/data/projects';
 import Reveal from '@/components/Reveal';
@@ -194,7 +194,7 @@ export default function Home({ onNavigate }: { onNavigate: (path: string) => voi
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-ink-500 line-clamp-2">{project.tagline}</p>
                     <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-copper-600">
-                      Read case study
+                      View project details
                       <ArrowRight size={14} className="transition-transform duration-200 group-hover:translate-x-1" />
                     </span>
                   </div>
@@ -215,9 +215,6 @@ export default function Home({ onNavigate }: { onNavigate: (path: string) => voi
         </div>
       </section>
 
-      <div className="flex justify-center pb-10 text-ink-400">
-        <ChevronDown size={18} aria-hidden="true" />
-      </div>
     </div>
   );
 }

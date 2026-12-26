@@ -106,8 +106,8 @@ export const projects: Project[] = [
     tagline:
       'A group robotics project focused on autonomous movement, sensor-based navigation, and improving motion accuracy.',
     tags: ['Robotics', 'Motors', 'Control Logic', 'Team Project'],
-    year: 'Current',
-    context: 'Group project',
+    year: 'Apr. 2026 – May 2026',
+    context: 'Robotics engineering project',
     image: '/XRP.jpg',
     imageAlt: 'XRP robot built for autonomous movement and sensor-based navigation',
     imageNote: 'Project photo',

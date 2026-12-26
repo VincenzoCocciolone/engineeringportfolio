@@ -2,7 +2,8 @@
 
 ## Product intent & audience
 
-- Single-page-app portfolio (Vite + React + Tailwind + lucide-react) for an Electrical Engineering student at UC Davis; primary audience is engineering recruiters.
+- Single-page-app portfolio (Vite + React + Tailwind + lucide-react) for Vincenzo Cocciolone, Electrical Engineering undergraduate at UC Davis (EE @ UC Davis branding); primary audience is engineering recruiters.
+- Page title: "Vincenzo Cocciolone | Electrical Engineering Portfolio · UC Davis Undergraduate".
 - Four documented projects: Dual-Axis Solar Tracker, ESP32-CAM Motion Detection System, Adaptive Traffic Light System, XRP Robotics Project. Each has a detail page with Problem / Approach / Outcome format.
 - Site sections: Home, About, Projects, Skills, Contact. No backend, auth, dashboards, or extra features per user direction.
 - Strict no-fabrication rule: no invented achievements, results, or qualifications; placeholders used where info is unavailable. Copy is centralized for easy editing.
@@ -10,27 +11,30 @@
 ## Brand personality & voice
 
 - Professional, personable, concise; sophisticated engineering tone — distinctive rather than generic-student.
-- Contact copy is honest with the user; skills content was flagged as example-only since no résumé was actually provided.
+- Project links read "View project details" (not "read case study"). XRP project labeled "Robotics engineering project" (not "group project"), dated Apr. 2026 – May 2026.
+- Education copy: "B.S. Electrical Engineering · Expected June 2028" on home page.
 
 ## Visual design & UX direction
 
 - Palette: warm off-white base with ink-dark sections; copper and teal engineering-inspired accents; subtle circuit-grid texture on dark panels ("blueprint" hero).
 - Typography: Space Grotesk (display), Inter (body), JetBrains Mono (technical/mono accents); strong hierarchy.
-- Layout: minimalist, generous whitespace, well-organized sections; responsive with a mobile menu.
-- Motion: subtle scroll-reveal animations and hover transitions, performance-conscious; no skill-level proficiency ratings (omitted to avoid implying unverified proficiency).
-- Reusable components + a `src/data/` content layer so projects/skills/bio are edited as plain text.
+- Layout: minimalist, generous whitespace, well-organized sections; responsive with a mobile menu. Hero has View Projects / Get in Touch CTAs plus LinkedIn and email (inbox) icon buttons — LinkedIn points to the user's profile URL.
+- Motion: subtle scroll-reveal animations and hover transitions, performance-conscious; no skill-level proficiency ratings (avoids implying unverified proficiency). No decorative scroll-down chevron (removed as purposeless).
+- Reusable components + a `src/data/` content layer so projects/skills/bio are edited as plain text. No "photos are from build documentation" note on Projects page.
 
 ## Decisions, constraints & rationale
 
 - Framework: Vite + React (JSX), Tailwind, lucide-react icons only; `@/` path alias to `src/` (see `.bolt/prompt`).
-- All editable content (name, email, LinkedIn, GitHub, grad year, bio, experience, projects, skills) lives in `src/data/`; name is currently a placeholder ("Your Name").
-- Project images are stock placeholders explicitly labeled as such; swap via links in the projects data file.
+- All editable content (bio, email, LinkedIn, GitHub, grad year, experience, projects, skills) lives in `src/data/`.
+- LinkedIn URL is now the user's real profile (vincenzococciolone); treat as authoritative.
+- Project images are placeholders; swap via links in the projects data file.
 - Contact form is UI-only (client-side success/error feedback) — not wired to a form service yet.
 - Typecheck and build pass cleanly.
 
 ## Open questions & assumptions
 
-- No résumé was provided: skills lists are examples and must be verified/replaced by the user; no résumé file stored.
-- Personal identity fields (name, email, LinkedIn, GitHub, graduation year) still placeholders — user to fill in.
+- Skills lists remain example-only; must be verified/replaced by the user (no résumé provided).
+- Remaining placeholders: email, GitHub, and any other identity fields besides the confirmed name/LinkedIn/graduation date.
 - Contact form backend/form-service choice unresolved.
 - Interests assumed per user prompt: embedded systems, circuit design, power systems, robotics.
+- Two social-preview `<title>` tags may still need the updated page title — verify.
