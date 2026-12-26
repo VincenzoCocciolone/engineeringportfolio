@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { CheckCircle2, Github, Linkedin, Mail, MapPin, Send } from 'lucide-react';
+import { CheckCircle2, Github, Handshake, Linkedin, Mail, MapPin, Send } from 'lucide-react';
 import { profile } from '@/data/profile';
 import SectionHeading from '@/components/SectionHeading';
 import Reveal from '@/components/Reveal';
@@ -149,7 +149,26 @@ export default function Contact() {
                 </span>
                 <div>
                   <p className="text-sm font-semibold text-ink-900">LinkedIn</p>
-                  <p className="text-sm text-ink-500">Connect with me professionally</p>
+                  <p className="text-sm text-ink-500">Connect with me on LinkedIn</p>
+                </div>
+              </a>
+            </Reveal>
+          )}
+
+          {profile.handshake && (
+            <Reveal delay={180}>
+              <a
+                href={profile.handshake}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center gap-4 rounded-xl border border-ink-900/10 bg-white p-5 hover:border-copper-300 hover:shadow-[0_8px_30px_rgba(18,21,26,0.06)] transition-all duration-300"
+              >
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-ink-900 text-copper-300">
+                  <Handshake size={17} />
+                </span>
+                <div>
+                  <p className="text-sm font-semibold text-ink-900">Handshake</p>
+                  <p className="text-sm text-ink-500">Connect with me on Handshake</p>
                 </div>
               </a>
             </Reveal>

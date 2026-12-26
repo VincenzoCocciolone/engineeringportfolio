@@ -1,7 +1,8 @@
 export const profile = {
   name: 'Vincenzo Cocciolone',
   title: 'Electrical Engineering Student',
-  heroTitle: 'Vincenzo Cocciolone | Electrical Engineering Portfolio',
+  heroTitle: 'Vincenzo Cocciolone',
+  heroTitleLine2: 'Electrical Engineering Portfolio',
   heroSubtitle: 'UC Davis Undergraduate',
   school: 'University of California, Davis',
   graduation: 'B.S. Electrical Engineering · Expected June 2028',

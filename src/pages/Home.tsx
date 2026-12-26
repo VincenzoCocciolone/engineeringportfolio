@@ -34,6 +34,7 @@ export default function Home({ onNavigate }: { onNavigate: (path: string) => voi
             style={{ animationDelay: '100ms' }}
           >
             {profile.heroTitle}
+            <span className="block text-copper-300 mt-2">{profile.heroTitleLine2}</span>
             <span className="block text-copper-300 mt-2">{profile.heroSubtitle}</span>
           </h1>
 
