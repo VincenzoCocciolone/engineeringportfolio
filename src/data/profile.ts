@@ -13,7 +13,7 @@ export const profile = {
   handshake: 'https://ucdavis.joinhandshake.com/profiles/xr846y',
   github: null,
   resumeUrl: '/Vincenzo_Cocciolone_-_Resume_Summer_2027.pdf',
-  resumeNote: 'Résumé available to view',
+  resumeNote: 'Resume available to view',
   heroIntro:
     'I am an Electrical Engineering student at UC Davis who builds embedded systems and physical prototypes. My experience spans Arduino and ESP32 projects, sensor integration, circuit analysis, MATLAB modeling, and collaborative robotics work.',
   aboutBio: [

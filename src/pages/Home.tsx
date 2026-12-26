@@ -19,23 +19,13 @@ export default function Home({ onNavigate }: { onNavigate: (path: string) => voi
         />
 
         <div className="relative max-w-6xl mx-auto px-6 pt-24 pb-20 sm:pt-32 sm:pb-28">
-          <div className="animate-fade-up flex items-center gap-2 mb-6">
-            <span className="relative flex h-2.5 w-2.5">
-              <span className="absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-60 animate-pulse-dot" />
-              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-teal-400" />
-            </span>
-            <p className="font-mono text-xs sm:text-sm tracking-[0.2em] uppercase text-teal-400">
-              Open to internships & research
-            </p>
-          </div>
-
           <h1
             className="animate-fade-up font-display text-4xl sm:text-6xl font-semibold tracking-tight leading-[1.1] max-w-3xl"
             style={{ animationDelay: '100ms' }}
           >
             {profile.heroTitle}
             <span className="block text-copper-300 mt-2">{profile.heroTitleLine2}</span>
-            <span className="block text-copper-300 mt-2">{profile.heroSubtitle}</span>
+            <span className="block text-ink-400 text-2xl sm:text-3xl mt-4 font-medium">{profile.heroSubtitle}</span>
           </h1>
 
           <p

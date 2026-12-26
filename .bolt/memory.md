@@ -12,8 +12,9 @@
 - Professional, personable, concise; sophisticated engineering tone — distinctive rather than generic-student.
 - Project links read "View project details" (not "read case study"). XRP project labeled "Robotics engineering project" (not "group project"), dated Apr. 2026 – May 2026.
 - Education copy: "B.S. Electrical Engineering · Expected June 2028" on home page.
-- Home hero title has no pipe separator: "Vincenzo Cocciolone" and "Electrical Engineering Portfolio" each on their own line, with "UC Davis Undergraduate" subtitle below (user-requested split).
-- Contact page link cards: "Connect with me on LinkedIn" and "Connect with me on Handshake" (Handshake card sits under LinkedIn).
+- Home hero: "Vincenzo Cocciolone" on one line, "Electrical Engineering Portfolio" combined on a single line, with "UC Davis Undergraduate" subtitle below.
+- No "Open to internships & research" badge at the top of the home page (removed per user request).
+- Contact page link cards: "Connect with me on LinkedIn" and "Connect with me on Handshake" (Handshake card sits under LinkedIn). Résumé link on Contact reads "Resume available to view" (American spelling, no accent).
 - No "Want the full detail?" résumé-offer callout on the Skills page (removed).
 
 ## Visual design & UX direction
