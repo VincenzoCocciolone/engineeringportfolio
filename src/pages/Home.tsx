@@ -20,7 +20,7 @@ export default function Home({ onNavigate }: { onNavigate: (path: string) => voi
 
         <div className="relative max-w-6xl mx-auto px-6 pt-24 pb-20 sm:pt-32 sm:pb-28">
           <h1
-            className="animate-fade-up font-display text-4xl sm:text-6xl font-semibold tracking-tight leading-[1.1] max-w-3xl"
+            className="animate-fade-up font-display text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.1]"
             style={{ animationDelay: '100ms' }}
           >
             {profile.heroTitle}

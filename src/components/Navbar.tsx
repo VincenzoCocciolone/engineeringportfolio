@@ -37,7 +37,7 @@ export default function Navbar({ currentPath }: { currentPath: string }) {
             <Zap size={15} strokeWidth={2.2} />
           </span>
           <span className="font-display font-semibold text-ink-900 tracking-tight">
-            EE @ UC Davis
+            Electrical Engineering @ UC Davis
           </span>
         </a>
 
